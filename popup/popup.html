@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jira RTL Settings</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <img src="../icons/icon48.png" alt="Jira RTL" class="logo" />
+        <div>
+          <h1>Jira RTL</h1>
+          <p class="domain">All Jira instances</p>
+        </div>
+      </div>
+      <label class="switch" title="Enable or disable Jira RTL">
+        <input type="checkbox" id="enabled" />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <main class="options" id="options-panel">
+      <label class="option-row">
+        <div class="option-text">
+          <span class="option-title">Smart Text Direction</span>
+          <span class="option-desc">Auto-detect Persian/English in inputs &amp; comments</span>
+        </div>
+        <input type="checkbox" id="autoTextDirection" class="checkbox" />
+      </label>
+
+      <label class="option-row">
+        <div class="option-text">
+          <span class="option-title">Keep Code &amp; Keys LTR</span>
+          <span class="option-desc">Preserve left-to-right for code blocks &amp; issue keys</span>
+        </div>
+        <input type="checkbox" id="ltrCodeAndKeys" class="checkbox" />
+      </label>
+    </main>
+
+    <footer class="footer">
+      <span id="status-text">Changes apply immediately</span>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

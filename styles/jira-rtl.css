@@ -1,0 +1,55 @@
+/* Jira RTL Extension Styles */
+
+/* Smart auto-direction for mixed Persian/English content */
+html.jira-rtl-enabled.jira-rtl-auto input[type="text"],
+html.jira-rtl-enabled.jira-rtl-auto input[type="search"],
+html.jira-rtl-enabled.jira-rtl-auto textarea,
+html.jira-rtl-enabled.jira-rtl-auto [contenteditable="true"],
+html.jira-rtl-enabled.jira-rtl-auto .ProseMirror,
+html.jira-rtl-enabled.jira-rtl-auto body#tinymce,
+html.jira-rtl-enabled.jira-rtl-auto .mce-content-body,
+html.jira-rtl-enabled.jira-rtl-auto .ak-renderer-document,
+html.jira-rtl-enabled.jira-rtl-auto .ak-renderer-document p,
+html.jira-rtl-enabled.jira-rtl-auto .ak-renderer-document li,
+html.jira-rtl-enabled.jira-rtl-auto .ak-renderer-document h1,
+html.jira-rtl-enabled.jira-rtl-auto .ak-renderer-document h2,
+html.jira-rtl-enabled.jira-rtl-auto .ak-renderer-document h3,
+html.jira-rtl-enabled.jira-rtl-auto .ak-renderer-document h4,
+html.jira-rtl-enabled.jira-rtl-auto .user-content-block,
+html.jira-rtl-enabled.jira-rtl-auto .user-content-block p,
+html.jira-rtl-enabled.jira-rtl-auto .user-content-block li,
+html.jira-rtl-enabled.jira-rtl-auto .action-body,
+html.jira-rtl-enabled.jira-rtl-auto .action-body p,
+html.jira-rtl-enabled.jira-rtl-auto .action-body li,
+html.jira-rtl-enabled.jira-rtl-auto #summary-val,
+html.jira-rtl-enabled.jira-rtl-auto .ghx-summary,
+html.jira-rtl-enabled.jira-rtl-auto [data-testid="issue.views.issue-base.foundation.summary.heading"] {
+  unicode-bidi: plaintext;
+  text-align: start;
+}
+
+/* Keep code blocks, inline code, URLs, and issue keys LTR */
+html.jira-rtl-enabled.jira-rtl-ltr-code pre,
+html.jira-rtl-enabled.jira-rtl-ltr-code code,
+html.jira-rtl-enabled.jira-rtl-ltr-code kbd,
+html.jira-rtl-enabled.jira-rtl-ltr-code samp,
+html.jira-rtl-enabled.jira-rtl-ltr-code .codeContent,
+html.jira-rtl-enabled.jira-rtl-ltr-code .preformattedContent,
+html.jira-rtl-enabled.jira-rtl-ltr-code .code-block,
+html.jira-rtl-enabled.jira-rtl-ltr-code [data-testid*="code"],
+html.jira-rtl-enabled.jira-rtl-ltr-code [class*="code-block"] {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: left;
+}
+
+html.jira-rtl-enabled.jira-rtl-ltr-code a.issue-link,
+html.jira-rtl-enabled.jira-rtl-ltr-code .ghx-key,
+html.jira-rtl-enabled.jira-rtl-ltr-code .issue-link-key,
+html.jira-rtl-enabled.jira-rtl-ltr-code [data-testid*="issue-key"],
+html.jira-rtl-enabled.jira-rtl-ltr-code [data-testid*="key.issue-link"],
+html.jira-rtl-enabled.jira-rtl-ltr-code input[type="url"],
+html.jira-rtl-enabled.jira-rtl-ltr-code input[type="email"] {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
